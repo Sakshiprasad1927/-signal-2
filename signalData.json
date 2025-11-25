@@ -1,0 +1,63 @@
+{
+  "points": {
+    "point1": { "lat": 28.6139, "lng": 77.2090, "sim": "Jio", "strength": -70 },
+    "point2": { "lat": 28.6145, "lng": 77.2102, "sim": "Airtel", "strength": -62 },
+    "point3": { "lat": 28.6151, "lng": 77.2114, "sim": "VI", "strength": -78 },
+    "point4": { "lat": 28.6160, "lng": 77.2127, "sim": "Jio", "strength": -68 },
+    "point5": { "lat": 28.6173, "lng": 77.2138, "sim": "Airtel", "strength": -73 },
+
+    "point6": { "lat": 28.6201, "lng": 77.2145, "sim": "VI", "strength": -82 },
+    "point7": { "lat": 28.6214, "lng": 77.2159, "sim": "Jio", "strength": -66 },
+    "point8": { "lat": 28.6228, "lng": 77.2172, "sim": "Airtel", "strength": -60 },
+    "point9": { "lat": 28.6239, "lng": 77.2184, "sim": "VI", "strength": -75 },
+    "point10": { "lat": 28.6252, "lng": 77.2195, "sim": "Jio", "strength": -64 },
+
+    "point11": { "lat": 28.6265, "lng": 77.2208, "sim": "Airtel", "strength": -72 },
+    "point12": { "lat": 28.6278, "lng": 77.2221, "sim": "VI", "strength": -83 },
+    "point13": { "lat": 28.6291, "lng": 77.2233, "sim": "Jio", "strength": -67 },
+    "point14": { "lat": 28.6304, "lng": 77.2247, "sim": "Airtel", "strength": -58 },
+    "point15": { "lat": 28.6318, "lng": 77.2259, "sim": "VI", "strength": -80 },
+
+    "point16": { "lat": 28.6332, "lng": 77.2272, "sim": "Jio", "strength": -69 },
+    "point17": { "lat": 28.6344, "lng": 77.2285, "sim": "Airtel", "strength": -63 },
+    "point18": { "lat": 28.6357, "lng": 77.2298, "sim": "VI", "strength": -77 },
+    "point19": { "lat": 28.6370, "lng": 77.2310, "sim": "Jio", "strength": -71 },
+    "point20": { "lat": 28.6383, "lng": 77.2324, "sim": "Airtel", "strength": -59 },
+
+    "point21": { "lat": 28.6397, "lng": 77.2336, "sim": "VI", "strength": -84 },
+    "point22": { "lat": 28.6409, "lng": 77.2349, "sim": "Jio", "strength": -68 },
+    "point23": { "lat": 28.6422, "lng": 77.2361, "sim": "Airtel", "strength": -61 },
+    "point24": { "lat": 28.6435, "lng": 77.2374, "sim": "VI", "strength": -76 },
+    "point25": { "lat": 28.6449, "lng": 77.2386, "sim": "Jio", "strength": -65 },
+
+    "point26": { "lat": 28.6462, "lng": 77.2399, "sim": "Airtel", "strength": -73 },
+    "point27": { "lat": 28.6475, "lng": 77.2411, "sim": "VI", "strength": -82 },
+    "point28": { "lat": 28.6488, "lng": 77.2424, "sim": "Jio", "strength": -70 },
+    "point29": { "lat": 28.6501, "lng": 77.2438, "sim": "Airtel", "strength": -62 },
+    "point30": { "lat": 28.6513, "lng": 77.2449, "sim": "VI", "strength": -79 },
+
+    "point31": { "lat": 28.6527, "lng": 77.2462, "sim": "Jio", "strength": -67 },
+    "point32": { "lat": 28.6540, "lng": 77.2474, "sim": "Airtel", "strength": -58 },
+    "point33": { "lat": 28.6553, "lng": 77.2487, "sim": "VI", "strength": -81 },
+    "point34": { "lat": 28.6566, "lng": 77.2499, "sim": "Jio", "strength": -72 },
+    "point35": { "lat": 28.6579, "lng": 77.2512, "sim": "Airtel", "strength": -64 },
+
+    "point36": { "lat": 28.6592, "lng": 77.2525, "sim": "VI", "strength": -83 },
+    "point37": { "lat": 28.6606, "lng": 77.2537, "sim": "Jio", "strength": -69 },
+    "point38": { "lat": 28.6619, "lng": 77.2550, "sim": "Airtel", "strength": -60 },
+    "point39": { "lat": 28.6632, "lng": 77.2564, "sim": "VI", "strength": -76 },
+    "point40": { "lat": 28.6645, "lng": 77.2576, "sim": "Jio", "strength": -68 },
+
+    "point41": { "lat": 28.6658, "lng": 77.2589, "sim": "Airtel", "strength": -57 },
+    "point42": { "lat": 28.6672, "lng": 77.2602, "sim": "VI", "strength": -82 },
+    "point43": { "lat": 28.6685, "lng": 77.2614, "sim": "Jio", "strength": -71 },
+    "point44": { "lat": 28.6698, "lng": 77.2627, "sim": "Airtel", "strength": -63 },
+    "point45": { "lat": 28.6711, "lng": 77.2639, "sim": "VI", "strength": -79 },
+
+    "point46": { "lat": 28.6724, "lng": 77.2652, "sim": "Jio", "strength": -66 },
+    "point47": { "lat": 28.6738, "lng": 77.2665, "sim": "Airtel", "strength": -59 },
+    "point48": { "lat": 28.6750, "lng": 77.2678, "sim": "VI", "strength": -81 },
+    "point49": { "lat": 28.6763, "lng": 77.2691, "sim": "Jio", "strength": -73 },
+    "point50": { "lat": 28.6776, "lng": 77.2703, "sim": "Airtel", "strength": -60 }
+  }
+}  
